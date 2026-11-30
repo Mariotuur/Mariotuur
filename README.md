@@ -14,8 +14,8 @@
 
 - :school: I am a CS Student in my 4th year at [US University of Seville](https://www.us.es/estudiar/que-estudiar/oferta-de-grados/grado-en-ingenieria-informatica-tecnologias-informaticas)
   
-- :technologist: *Currently learning on* Cloud Computing *&* Computer Security
-- :boom: You will be able to visit my [LINKEDIN](...) to stay in touch in a FUTURE!
+- :technologist: *Currently learning on* Cloud Computing *&* Computer Security but Cybersecurity and the IoT are the fields I´m more keen on
+- :boom: Here you have my [LinkedIn profile](https://www.linkedin.com/in/mario-tur-pantion)
 <br>
 
 ## 🛠️ My Skills
